@@ -1,0 +1,13 @@
+# n8n Workflow Builder - Dependencies
+# Core
+rich>=13.7.0
+inquirer>=3.2.0
+click>=8.1.0
+pyyaml>=6.0.1
+
+# n8n workflow generation
+jsonschema>=4.20.0
+
+# Utilities
+python-dotenv>=1.0.0
+dateutil>=2.8.2
